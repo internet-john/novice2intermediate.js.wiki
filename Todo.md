@@ -1,0 +1,1 @@
+* Rewrite code to es2015
